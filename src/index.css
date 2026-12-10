@@ -1,0 +1,176 @@
+@import "tailwindcss";
+
+/* ── Pretendard (self-hosted: 400 / 700 / 900) ─────────────────────────── */
+@font-face {
+  font-family: "Pretendard";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("/fonts/Pretendard-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Pretendard";
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("/fonts/Pretendard-Bold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Pretendard";
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+  src: url("/fonts/Pretendard-Black.woff2") format("woff2");
+}
+
+@theme {
+  --font-sans: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic",
+    "Noto Sans KR", system-ui, sans-serif;
+
+  --color-paper: #fdf6e9;
+  --color-paper-2: #f9eeda;
+  --color-paper-3: #f4e3c8;
+  --color-ink: #2b2119;
+  --color-soft: #5d4b3a;
+  --color-mute: #8a7359;
+  --color-coral: #c2452a;
+  --color-coral-2: #e0603f;
+  --color-green: #1e5c4a;
+  --color-sky: #3b6a86;
+  --color-line: rgba(43, 33, 25, 0.14);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    word-break: keep-all;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    background: rgba(194, 69, 42, 0.18);
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  input[type="number"]::-webkit-outer-spin-button,
+  input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  input[type="number"] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+  }
+}
+
+@layer components {
+  .paper-grid {
+    background-image:
+      linear-gradient(rgba(43, 33, 25, 0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(43, 33, 25, 0.035) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+
+  .card-paper {
+    background: rgba(255, 252, 245, 0.86);
+    border: 1px solid var(--color-line);
+    box-shadow: 0 18px 40px -28px rgba(43, 33, 25, 0.45);
+    backdrop-filter: blur(2px);
+  }
+
+  .tape {
+    position: absolute;
+    width: 96px;
+    height: 26px;
+    background: rgba(214, 186, 138, 0.55);
+    box-shadow: 0 1px 2px rgba(43, 33, 25, 0.12);
+  }
+
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 16px;
+    background: var(--color-coral);
+    color: #fff8ef;
+    font-weight: 900;
+    letter-spacing: -0.01em;
+    box-shadow: 0 14px 26px -16px rgba(194, 69, 42, 0.9);
+    transition:
+      transform 0.14s ease,
+      background 0.14s ease;
+  }
+  .btn-primary:hover {
+    background: #ad3b23;
+  }
+  .btn-primary:active {
+    transform: translateY(1px) scale(0.995);
+  }
+
+  .btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border-radius: 14px;
+    border: 1px solid var(--color-line);
+    background: rgba(255, 255, 255, 0.6);
+    color: var(--color-ink);
+    font-weight: 700;
+    transition:
+      background 0.14s ease,
+      border-color 0.14s ease;
+  }
+  .btn-ghost:hover {
+    background: #fff;
+    border-color: rgba(43, 33, 25, 0.26);
+  }
+
+  .chip {
+    border-radius: 999px;
+    border: 1px solid var(--color-line);
+    background: rgba(255, 255, 255, 0.7);
+    padding: 7px 14px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--color-soft);
+  }
+  .chip:hover {
+    border-color: rgba(194, 69, 42, 0.4);
+    color: var(--color-coral);
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.rise {
+  animation: rise 0.45s cubic-bezier(0.22, 0.68, 0.32, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rise {
+    animation: none;
+  }
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mom.trendtopichub.com/sitemap.xml

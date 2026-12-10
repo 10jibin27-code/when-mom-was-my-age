@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>엄마가 내 나이였을 때 — 그해 생애단계와 물가를 겹쳐보기</title>
+    <meta
+      name="description"
+      content="내 출생연도와 엄마 출생연도만 넣으면, 엄마가 지금 내 나이였던 그해에 내가 몇 살이었는지와 그해 최저임금·버스요금·짜장면·출생아 수를 공식 통계로 보여줍니다. 10초, 설치 없이, 서버 저장 없음."
+    />
+    <meta
+      name="keywords"
+      content="엄마가 내 나이였을 때, 엄마 나이, 부모님 나이 비교, 그때 물가, 옛날 물가, 최저임금 변천, 짜장면 가격 변천, 서울 버스요금 변천, 출생아 수, 세대 비교, 가족 카드"
+    />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <meta name="author" content="트렌드토픽허브" />
+    <meta name="theme-color" content="#fdf6e9" />
+    <meta name="application-name" content="엄마가 내 나이였을 때" />
+    <meta name="google-adsense-account" content="ca-pub-2988340683154911" />
+
+    <link rel="canonical" href="https://mom.trendtopichub.com/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:site_name" content="엄마가 내 나이였을 때" />
+    <meta property="og:title" content="엄마가 내 나이였을 때 — 엄마는 뭐 하고 있었을까?" />
+    <meta
+      property="og:description"
+      content="출생연도 두 개만 넣으면 끝. 엄마가 지금 내 나이였던 그해, 내가 몇 살이었는지와 그때의 최저임금·버스요금·짜장면·출생아 수를 겹쳐서 보여줘요."
+    />
+    <meta property="og:url" content="https://mom.trendtopichub.com/" />
+    <meta property="og:image" content="https://mom.trendtopichub.com/og-cover.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="엄마가 내 나이였을 때 — 그해 생애단계와 물가를 겹쳐보는 화면" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="엄마가 내 나이였을 때 — 엄마는 뭐 하고 있었을까?" />
+    <meta
+      name="twitter:description"
+      content="엄마가 지금 내 나이였던 그해, 나는 몇 살이었을까. 그때 최저임금·짜장면·버스요금까지 공식 통계로."
+    />
+    <meta name="twitter:image" content="https://mom.trendtopichub.com/og-cover.png" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "엄마가 내 나이였을 때",
+        "url": "https://mom.trendtopichub.com/",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "Web",
+        "inLanguage": "ko-KR",
+        "isAccessibleForFree": true,
+        "description": "내 출생연도와 가족의 출생연도로 '그 사람이 지금 내 나이였던 해'를 찾아, 생애단계 문장과 그해의 공식 통계(최저임금·서울 버스요금·짜장면 가격·출생아 수·물가 환산)를 함께 보여주는 무료 웹앱입니다. 모든 계산은 브라우저 안에서만 이루어집니다.",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+        "featureList": [
+          "출생연도 두 개로 생애단계 문장 자동 생성",
+          "1940~2026 한국 공식통계 연도 DB",
+          "그해 1만 원의 오늘 가치 환산",
+          "짜장면·버스·최저임금 구매력 비교",
+          "9:16·1:1 결과 카드 PNG 저장과 공유",
+          "입력값이 담긴 링크로 가족이 바로 재계산"
+        ],
+        "publisher": {
+          "@type": "Organization",
+          "name": "트렌드토픽허브",
+          "url": "https://trendtopichub.com/"
+        }
+      }
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "어떤 숫자를 보여주나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "그해의 소비자물가지수로 환산한 1만 원의 오늘 가치, 짜장면 한 그릇 값, 서울 시내버스 요금, 최저임금 시급, 전국 출생아 수입니다. 값마다 출처를 함께 표시합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "출생연도를 입력하면 저장되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "아니요. 서버가 없고 모든 계산은 브라우저 안에서만 합니다. 공유 링크를 만들면 주소 뒤에 출생연도가 붙지만, 그 링크를 보내기 전까지 어디에도 남지 않습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "엄마가 나보다 나이가 적거나 동갑이면 어떻게 되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "동갑이면 둘 다 태어난 해를, 상대가 어리면 내가 그 나이였던 해를 대신 겹쳐서 보여줍니다. 억지로 문장을 만들지 않고 계산이 성립하는 쪽으로 바꿔요."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "숫자가 실제 그해 가격과 다른데요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "짜장면·버스 요금은 조사 기관의 평균값이라 동네와 가게에 따라 다릅니다. 물가 환산은 소비자물가지수 총지수 기준이라 집값이나 등록금처럼 개별 품목과는 차이가 날 수 있습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "990원 3대 액자를 지금 살 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "아직 준비 중입니다. 지금은 결제 기능이 없고, 무료 카드 저장과 공유만 됩니다. 만드는 중이라는 안내만 보여드리고 결제를 받지 않습니다."
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <p style="padding: 24px; font-family: sans-serif">
+        엄마가 내 나이였을 때는 자바스크립트가 필요한 서비스입니다. 브라우저에서 자바스크립트를 켜 주세요.
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

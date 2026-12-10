@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      @font-face {
+        font-family: "Pretendard";
+        font-weight: 400;
+        src: url("../public/fonts/Pretendard-Regular.woff2") format("woff2");
+      }
+      @font-face {
+        font-family: "Pretendard";
+        font-weight: 700;
+        src: url("../public/fonts/Pretendard-Bold.woff2") format("woff2");
+      }
+      @font-face {
+        font-family: "Pretendard";
+        font-weight: 900;
+        src: url("../public/fonts/Pretendard-Black.woff2") format("woff2");
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        width: 1200px;
+        height: 630px;
+        font-family: "Pretendard", sans-serif;
+        color: #2b2119;
+        background:
+          radial-gradient(900px 500px at 96% 0%, #f3c9a0 0%, rgba(243, 201, 160, 0) 62%),
+          radial-gradient(700px 500px at 0% 100%, #c9dcc4 0%, rgba(201, 220, 196, 0) 60%),
+          linear-gradient(120deg, #fdf6e9 0%, #fbf1e0 55%, #f6e7cf 100%);
+        position: relative;
+        overflow: hidden;
+      }
+      .grid {
+        position: absolute;
+        inset: 0;
+        background-image:
+          linear-gradient(rgba(43, 33, 25, 0.045) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(43, 33, 25, 0.045) 1px, transparent 1px);
+        background-size: 30px 30px;
+      }
+      .wrap {
+        position: relative;
+        padding: 58px 64px;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-weight: 900;
+        font-size: 27px;
+        color: #c2452a;
+      }
+      .dot {
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        background: #c2452a;
+        color: #fff6ea;
+        display: grid;
+        place-items: center;
+        font-size: 18px;
+      }
+      .row {
+        display: flex;
+        align-items: flex-start;
+        gap: 34px;
+        margin-top: 34px;
+      }
+      .year {
+        font-weight: 900;
+        font-size: 190px;
+        line-height: 0.82;
+        letter-spacing: -0.04em;
+        color: #c2452a;
+      }
+      .copy {
+        padding-top: 8px;
+      }
+      .kicker {
+        font-size: 19px;
+        font-weight: 700;
+        color: #8a7359;
+        letter-spacing: 0.02em;
+      }
+      h1 {
+        margin-top: 12px;
+        font-size: 47px;
+        line-height: 1.28;
+        letter-spacing: -0.03em;
+        font-weight: 900;
+        max-width: 700px;
+      }
+      h1 em {
+        font-style: normal;
+        color: #1e5c4a;
+      }
+      .stats {
+        margin-top: 30px;
+        display: flex;
+        gap: 12px;
+      }
+      .stat {
+        background: rgba(255, 255, 255, 0.66);
+        border: 1.5px solid rgba(43, 33, 25, 0.14);
+        border-radius: 16px;
+        padding: 14px 20px;
+        min-width: 168px;
+      }
+      .stat b {
+        display: block;
+        font-size: 13px;
+        font-weight: 700;
+        color: #8a7359;
+      }
+      .stat span {
+        display: block;
+        margin-top: 4px;
+        font-size: 26px;
+        font-weight: 900;
+        letter-spacing: -0.02em;
+      }
+      .foot {
+        margin-top: auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: 16px;
+        font-weight: 700;
+        color: #8a7359;
+      }
+      .url {
+        color: #c2452a;
+        font-weight: 900;
+        font-size: 22px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="grid"></div>
+    <div class="wrap">
+      <div class="brand"><span class="dot">🌷</span>엄마가 내 나이였을 때</div>
+      <div class="row">
+        <div class="year">1999</div>
+        <div class="copy">
+          <p class="kicker">그해, 겹쳐본 나이 · 엄마의 31살</p>
+          <h1>엄마는 내 나이였던 1999년,<br />이미 4살인 나를 <em>키우고 있었대</em></h1>
+          <div class="stats">
+            <div class="stat"><b>그때 1만 원은</b><span>지금 19,495원</span></div>
+            <div class="stat"><b>짜장면 한 그릇</b><span>2,533원</span></div>
+            <div class="stat"><b>서울 시내버스</b><span>500원</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="foot">
+        <span>출생연도 두 개로 10초 만에 · 공식 통계 기반 · 서버 저장 없음</span>
+        <span class="url">mom.trendtopichub.com</span>
+      </div>
+    </div>
+  </body>
+</html>
