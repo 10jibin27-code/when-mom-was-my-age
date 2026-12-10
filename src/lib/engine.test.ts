@@ -137,6 +137,13 @@ describe('그해 숫자', () => {
     expect(overlay.insights[1]).toContain('버스')
   })
 
+  it('출생아 수 문장에 "명"이 겹치지 않는다', () => {
+    const overlay = ok(buildOverlay({ meBirth: 1995, targetBirth: 1968, relation: 'mom' }))
+    const line = overlay.insights.find((l) => l.includes('태어났어'))!
+    expect(line).toContain('62만 668명이 태어났어')
+    expect(line).not.toContain('명명')
+  })
+
   it('그해 대표 사건을 붙인다', () => {
     const overlay = ok(buildOverlay({ meBirth: 1995, targetBirth: 1968, relation: 'mom' }))
     expect(overlay.event).toBe('IMF 구제금융 조기 상환')

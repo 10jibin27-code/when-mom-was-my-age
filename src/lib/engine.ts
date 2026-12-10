@@ -158,7 +158,7 @@ function insightList(record: YearRecord): string[] {
 
   if (births && NOW.births) {
     lines.push(
-      `그해에는 ${countShort(births)}명이 태어났어. 지금(${NOW.births.year}년)은 ${countShort(NOW.births.value)}명.`,
+      `그해에는 ${countShort(births)}이 태어났어. 지금(${NOW.births.year}년)은 ${countShort(NOW.births.value)}.`,
     )
   }
 
