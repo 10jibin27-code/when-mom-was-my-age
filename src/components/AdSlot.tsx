@@ -9,8 +9,7 @@ interface Props {
 
 export default function AdSlot({ slot = AD_SLOT_DEFAULT, format = 'auto', className = '' }: Props) {
   const ref = useRef<HTMLModElement | null>(null)
-  const enabled = adsEnabled()
-  const hasSlot = enabled && slot.length > 0
+  const hasSlot = adsEnabled() && slot.length > 0
 
   useEffect(() => {
     if (!hasSlot || !ref.current) return
@@ -18,18 +17,12 @@ export default function AdSlot({ slot = AD_SLOT_DEFAULT, format = 'auto', classN
     pushAd()
   }, [hasSlot])
 
-  if (!hasSlot) {
-    return (
-      <div
-        className={`flex min-h-[92px] items-center justify-center rounded-2xl border border-dashed border-[color:var(--color-line)] bg-white/40 px-4 py-4 text-center ${className}`}
-        aria-hidden="true"
-      >
-        <span className="text-[11px] font-bold tracking-wide text-[color:var(--color-mute)]">
-          {enabled ? '광고 영역 (슬롯 ID 연결 대기)' : '광고 영역 · mom.trendtopichub.com 에서 표시됩니다'}
-        </span>
-      </div>
-    )
-  }
+  /*
+   * 슬롯 ID가 아직 없으면 광고 영역을 아예 그리지 않는다.
+   * (개발용 안내 문구·빈 점선 박스가 방문자에게 노출되지 않게 한다)
+   * AD_SLOT_DEFAULT 에 슬롯 ID를 넣으면 아래 <ins> 경로로 실제 광고가 붙는다.
+   */
+  if (!hasSlot) return null
 
   return (
     <div className={className}>
