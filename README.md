@@ -64,7 +64,7 @@ node scripts/visual-check.cjs   # 실제 브라우저 플로우 + PNG 검수
 
 - AdSense(`ca-pub-2988340683154911`)는 **실서비스 도메인(`*.trendtopichub.com`)에서만** 동적으로 로드한다.
   로컬·미리보기에서는 광고 요청을 보내지 않는다(콘솔 오류·허위 노출 방지).
-- 슬롯 ID는 `src/lib/ads.ts`의 `AD_SLOT_DEFAULT`에 넣는다. 비어 있으면 광고 요청 없이 자리만 비워 둔다.
+- 슬롯 ID는 `src/lib/ads.ts`의 `AD_SLOT_DEFAULT`에 넣는다. 비어 있으면 광고 요청도, 광고 영역 표시도 하지 않는다(개발용 안내 문구·빈 점선 박스가 방문자에게 노출되지 않도록 2026-12-11에 플레이스홀더를 제거).
 - `index.html`: OG/Twitter/JSON-LD(WebApplication + FAQPage), `public/`: `robots.txt`·`sitemap.xml`·`ads.txt`·`og-cover.png`.
 - `vercel.json`: SPA rewrite + 폰트 캐시 헤더.
 
