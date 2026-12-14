@@ -305,6 +305,8 @@ export default function Home() {
         </div>
       </form>
 
+      <AdSlot />
+
       <section className="rise grid gap-6 sm:grid-cols-[1.1fr_1fr] sm:items-center" style={{ animationDelay: '120ms' }}>
         <div>
           <p className="text-[11px] font-black tracking-[0.12em] text-[color:var(--color-coral)]">이런 한 장이 나와요</p>
